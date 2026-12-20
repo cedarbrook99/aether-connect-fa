@@ -548,7 +548,8 @@ header .logo{font-size:34px;line-height:1}
 #whiteaesther .wa-main-title{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px;text-align:center;line-height:1.6;margin-inline:auto}
 #whiteaesther .wa-main-title .wa-main-badge{flex:0 0 auto;align-self:center;white-space:nowrap;margin:0;padding:4px 14px;font-size:.8rem;line-height:1.7}
 #whiteaesther .wa-main-heading{text-wrap:balance}
-#whiteaesther .wa-main-heading .ico-svg{width:1em;height:1em;vertical-align:-.12em;margin-inline-start:.3em}
+#whiteaesther .wa-main-title::before,#whiteaesther .wa-main-title::after{content:none!important;display:none!important}
+#whiteaesther .wa-main-heading .ico-svg{display:none!important}
 #whiteaesther .wa-panel-intro{text-align:center;margin-inline:auto}
 @media(max-width:640px){#whiteaesther .wa-main-title{gap:6px 10px}}
 
@@ -833,7 +834,7 @@ header>p{text-wrap:balance;max-width:640px;margin-inline:auto;line-height:2}
     </details>
 
     <main id="whiteaesther" data-track="wa">
-      <div class="group-title wa-main-title"><span class="wa-main-badge">آموزش اصلی</span><span class="wa-main-heading"><span dir="ltr">WhiteAesther</span> برای گوشی و کامپیوتر <svg class="ico-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.8 19h18.4l-1.6-2.2H4.4z" fill="currentColor"/></svg></span></div>
+      <div class="group-title wa-main-title"><span class="wa-main-badge">آموزش اصلی</span><span class="wa-main-heading"><span dir="ltr">WhiteAesther</span> برای گوشی و کامپیوتر</span></div>
       <p class="panel-intro wa-panel-intro"><span>آموزش اصلی WhiteAesther برای گوشی و کامپیوتر؛ اول گوشی، بعد کامپیوتر.</span><span>آموزش PattNG گوشی داخل منوی کشویی بالاست.</span></p>
       <details class="wa-device" id="wa-details" open><summary class="wa-device-bar" aria-label="باز و بسته کردن آموزش WhiteAesther"><span class="wd-main">آموزش WhiteAesther · گوشی و کامپیوتر</span><span class="wd-hint"><span class="wd-open-text">برای باز کردن بزن</span><span class="wd-close-text">برای بستن بزن</span><span class="wd-chevron" aria-hidden="true">▾</span></span></summary><div class="wa-device-toggle" role="tablist" aria-label="انتخاب دستگاه WhiteAesther"><button type="button" role="tab" data-wa-device="phone" aria-selected="true">WhiteAesther گوشی 📱</button><button type="button" role="tab" data-wa-device="pc" aria-selected="false">WhiteAesther کامپیوتر 💻</button></div>
 <div class="wa-phone" id="wa-phone">
